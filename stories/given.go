@@ -20,7 +20,9 @@ type Given struct {
 	AddProfessional    func(admin *apptest.Session, rut, name, specialty string)
 	EnableForStaff     func(admin *apptest.Session, durationMin string)
 	OpenBooking        func(admin *apptest.Session)
-	PickSpecialtyChip  func(admin *apptest.Session, specialty string)
+	PickSpecialtyChip func(admin *apptest.Session, specialty string)
+	// ExpectServiceOffered elige el servicio name en la reserva y comprueba que muestra esos textos.
+	ExpectServiceOffered func(admin *apptest.Session, name string, texts ...string)
 	SignInAdmin        func(ses *apptest.Session)
 	// AddColor agrega un color con ese nombre a la paleta de la clínica, por su pantalla (las historias de IA nombran el color).
 	AddColor func(admin *apptest.Session, name string)
@@ -39,6 +41,7 @@ var All = apptest.Stories[Given]{
 	AgentDeleteAsksFirst,
 	AgentWithoutPermissionSaysSo,
 	AgentToolsOnlyWhereOpened,
+	ServiceWithoutPriceCannotBeActive,
 }
 
 // AddSpecialty agrega una especialidad en «Especialidades» con su prefijo (2 letras) y su nombre, desde la sesión del
@@ -57,6 +60,12 @@ func AddSpecialty(admin *apptest.Session, prefix, name string) {
 
 // AddService agrega un servicio activo en «Servicios» (eligiendo la primera especialidad, exento y CLP) y cierra la ficha.
 func AddService(admin *apptest.Session, sku, name, price string) {
+	addService(admin, sku, name, price, true)
+}
+
+// addService agrega un servicio en «Servicios»; active marca «Activo» y, si es true, cierra la ficha al final
+// (un servicio inactivo deja su ficha abierta para seguir editándolo).
+func addService(admin *apptest.Session, sku, name, price string, active bool) {
 	admin.OpenScreen(ui.ServicesID)
 	admin.FindButton(crudToggle).Click()
 	admin.FindButton(crudToggle).ExpectState(widget.Open)
@@ -65,8 +74,17 @@ func AddService(admin *apptest.Session, sku, name, price string) {
 	admin.FillField(servicecatalog.Service_.Name, name)
 	admin.ChooseOption(servicecatalog.Service_.TaxTreatment, 1)
 	admin.FillField(servicecatalog.Service_.Price, price)
-	admin.Check(servicecatalog.Service_.IsActive)
+	if active {
+		admin.Check(servicecatalog.Service_.IsActive)
+	}
 	admin.ChooseOption(servicecatalog.Service_.Currency, 1)
 	admin.ExpectPageText(name)
-	admin.FindButton(crudToggle).Click()
+	if active {
+		admin.FindButton(crudToggle).Click()
+	}
+}
+
+// AddInactiveService agrega un servicio en «Servicios» sin marcar «Activo» y deja su ficha abierta.
+func AddInactiveService(admin *apptest.Session, sku, name, price string) {
+	addService(admin, sku, name, price, false)
 }

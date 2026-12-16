@@ -19,8 +19,6 @@ var CreateServiceAppearsInBooking = apptest.Story[Given]{
 
 		g.OpenBooking(admin)
 		g.PickSpecialtyChip(admin, "Medicina general")
-		admin.ExpectPageText("Consulta médica")
-		admin.ExpectPageText("30 min")
-		admin.ExpectPageText("25000")
+		g.ExpectServiceOffered(admin, "Consulta médica", "30 min", "25000")
 	},
 }
