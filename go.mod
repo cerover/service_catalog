@@ -12,7 +12,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.20
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.189
+	webtyp.com/layout v0.3.190
 	webtyp.com/model v0.2.36
 	webtyp.com/orm v0.12.77
 	webtyp.com/palette v0.0.46
@@ -25,7 +25,6 @@ require (
 )
 
 require (
-	github.com/veltylabs/service_catalog/stories v0.6.84 // indirect
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/backoff v0.2.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
@@ -60,7 +59,7 @@ require (
 	webtyp.com/media v0.0.53 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/outbox v0.1.78 // indirect
-	webtyp.com/preferences v0.0.31 // indirect
+	webtyp.com/preferences v0.0.32 // indirect
 	webtyp.com/print v0.0.4 // indirect
 	webtyp.com/rpc v0.2.62 // indirect
 	webtyp.com/securityevent v0.0.12 // indirect
