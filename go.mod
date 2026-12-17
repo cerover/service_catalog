@@ -21,7 +21,7 @@ require (
 	webtyp.com/svg v0.3.46
 	webtyp.com/time v0.6.8
 	webtyp.com/unixid v0.3.6
-	webtyp.com/view v0.6.127
+	webtyp.com/view v0.6.128
 )
 
 require (
@@ -70,8 +70,6 @@ require (
 replace webtyp.com/dom => ../../../webtyp/dom
 
 replace webtyp.com/layout => ../../../webtyp/layout
-
-replace webtyp.com/view => ../../../webtyp/view
 
 replace webtyp.com/components => ../../../webtyp/components
 

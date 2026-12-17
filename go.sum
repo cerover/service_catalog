@@ -96,5 +96,7 @@ webtyp.com/svg v0.3.46 h1:Cf27LyGkcGyRV+iSxmU9mb8vIygca9G7o+tAFnBzjqo=
 webtyp.com/svg v0.3.46/go.mod h1:hJ+HGP7HYm4TKi7DiLP4Xndy0a6M2p2QLsbrfV2X538=
 webtyp.com/time v0.6.8 h1:WEFpKYfg4+HvjcWsx/BIk7rYoTDuMeZtKoKXLz2M8iA=
 webtyp.com/time v0.6.8/go.mod h1:x5ac3DVAdZiNQVP4KYhS+vBSQUejGkDOYJfy4zqSaRQ=
+webtyp.com/view v0.6.128 h1:0/eozIuiE4pLYXYZWznJJFPxNUTSMcCNgr1TBYwTeHk=
+webtyp.com/view v0.6.128/go.mod h1:Z859xdbqbagV9dU6UFsV+R2914OnxXOBi+GLLHyfa0E=
 webtyp.com/widgetstyle v0.0.8 h1:etlsFSvXkBxgzZCba0/KXkntXJ0AkPqetpGjf4D0wok=
 webtyp.com/widgetstyle v0.0.8/go.mod h1:WMRk55pE9VCkK0tRQZiMQxfvWhQEJfngWQ+eaDm2sIs=
