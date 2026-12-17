@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/agenttools v0.0.36
 	webtyp.com/crud v0.0.50
-	webtyp.com/dbsync v0.0.0-00010101000000-000000000000
+	webtyp.com/dbsync v0.3.118
 	webtyp.com/ddl v0.0.66
 	webtyp.com/definitioncheck v0.0.17
 	webtyp.com/events v0.1.22
@@ -78,7 +78,5 @@ replace webtyp.com/form => ../../../webtyp/form
 replace webtyp.com/widget => ../../../webtyp/widget
 
 replace webtyp.com/gamepad => ../../../webtyp/gamepad
-
-replace webtyp.com/dbsync => ../../../webtyp/dbsync
 
 replace webtyp.com/unixid => ../../../webtyp/unixid

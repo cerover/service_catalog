@@ -33,7 +33,7 @@ require (
 	webtyp.com/crud v0.0.50 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.42 // indirect
-	webtyp.com/dbsync v0.0.0-00010101000000-000000000000 // indirect
+	webtyp.com/dbsync v0.3.118 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/ddl v0.0.66 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
@@ -82,7 +82,5 @@ require (
 	webtyp.com/view v0.6.128 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
-
-replace webtyp.com/dbsync => ../../../../webtyp/dbsync
 
 replace webtyp.com/layout => ../../../../webtyp/layout
