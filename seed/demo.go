@@ -1,11 +1,12 @@
-//go:build wasm
-
 package seed
 
 import (
 	servicecatalog "github.com/veltylabs/service_catalog"
 	"github.com/veltylabs/service_catalog/ui"
 	"webtyp.com/crud"
+	"webtyp.com/palette"
+	paletteseed "webtyp.com/palette/seed"
+	paletteui "webtyp.com/palette/ui"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 	"webtyp.com/unixid"
@@ -31,14 +32,22 @@ func Demo() (view.Demo, error) {
 	if _, err := Load(mod, demoTenantID); err != nil {
 		return view.Demo{}, err
 	}
+	// La paleta de la clínica: el color de cada especialidad se elige de ella, como en la app.
+	colors, err := palette.New(db, ids, demoTenantID)
+	if err != nil {
+		return view.Demo{}, err
+	}
+	if err := paletteseed.Load(colors); err != nil {
+		return view.Demo{}, err
+	}
 	return view.Demo{
 		Label:      "Catálogo de Servicios",
 		Timezone:   "America/Santiago",
-		ActingAs:   "u1",
-		Modules:    []crud.Module{mod},
+		Cases:      []view.DemoCase{{ActingAs: "u1"}},
+		Modules:    []crud.Module{mod, colors},
 		Migrations: nil,
 		Screens: func(d view.BrowserDeps) []view.Screen {
-			return ui.Screens(d)
+			return append(ui.Screens(d), paletteui.Screens(d)...)
 		},
 	}, nil
 }

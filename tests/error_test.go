@@ -12,11 +12,11 @@ func TestSentinelErrorTexts(t *testing.T) {
 		err  error
 		text string
 	}{
-		{servicecatalog.ErrNotFound, "servicio_no_encontrado"},
-		{servicecatalog.ErrAlreadyExists, "servicio_duplicado"},
-		{servicecatalog.ErrSpecialtyNotFound, "especialidad_no_encontrada"},
-		{servicecatalog.ErrSpecialtyInUse, "especialidad en uso"},
-		{servicecatalog.ErrSpecialtyPrefixExists, "prefijo_duplicado"},
+		{servicecatalog.ErrNotFound, "service not found"},
+		{servicecatalog.ErrAlreadyExists, "duplicate service"},
+		{servicecatalog.ErrSpecialtyNotFound, "specialty not found"},
+		{servicecatalog.ErrSpecialtyInUse, "specialty in use"},
+		{servicecatalog.ErrSpecialtyPrefixExists, "duplicate prefix"},
 	}
 
 	for _, c := range cases {

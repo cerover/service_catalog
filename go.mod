@@ -46,7 +46,7 @@ require (
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
 	webtyp.com/font v0.0.7 // indirect
-	webtyp.com/form v0.4.95 // indirect
+	webtyp.com/form v0.4.98 // indirect
 	webtyp.com/gamepad v0.0.3 // indirect
 	webtyp.com/html v0.0.36 // indirect
 	webtyp.com/icons v0.0.58 // indirect
@@ -66,15 +66,3 @@ require (
 	webtyp.com/widget v0.6.61 // indirect
 	webtyp.com/widgetstyle v0.0.8 // indirect
 )
-
-replace webtyp.com/dom => ../../../webtyp/dom
-
-replace webtyp.com/components => ../../../webtyp/components
-
-replace webtyp.com/form => ../../../webtyp/form
-
-replace webtyp.com/widget => ../../../webtyp/widget
-
-replace webtyp.com/gamepad => ../../../webtyp/gamepad
-
-replace webtyp.com/unixid => ../../../webtyp/unixid

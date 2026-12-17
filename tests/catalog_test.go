@@ -77,7 +77,7 @@ func TestService_DuplicateSkuRejected(t *testing.T) {
 		t.Fatal("expected error for duplicate sku")
 	}
 	if err == nil { t.Fatal() }
-	if err.Error() != "loopback: 409 servicio_duplicado" {
+	if err.Error() != "loopback: 409 duplicate service" {
 		t.Fatalf("expected error service already exists, got %v", err)
 	}
 
@@ -122,7 +122,7 @@ func TestSpecialty_DeleteInUseRejected(t *testing.T) {
 	if err == nil {
 		t.Fatal("expected error, got nil")
 	}
-	if err.Error() != "loopback: 400 especialidad en uso" {
-		t.Fatalf("expected %v, got %v", "loopback: 400 especialidad en uso", err)
+	if err.Error() != "loopback: 400 specialty in use" {
+		t.Fatalf("expected %v, got %v", "loopback: 400 specialty in use", err)
 	}
 }

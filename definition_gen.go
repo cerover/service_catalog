@@ -4,7 +4,6 @@ package servicecatalog
 
 import (
 	"webtyp.com/model"
-	"webtyp.com/orm"
 	"webtyp.com/crud"
 	"webtyp.com/storage"
 	"webtyp.com/time"
@@ -90,23 +89,6 @@ var Specialty_ = struct {
 	Position: "position",
 	IsPublished: "is_published",
 	UpdatedAt: "updated_at",
-}
-
-func ReadOneSpecialty(qb *orm.QB, model *Specialty) (*Specialty, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllSpecialty(qb *orm.QB) (SpecialtyList, error) {
-	var results SpecialtyList
-	err := qb.ReadAll(
-		func() model.Model { return &Specialty{} },
-		func(m model.Model) { results = append(results, m.(*Specialty)) },
-	)
-	return results, err
 }
 
 type Service struct {
@@ -230,23 +212,6 @@ var Service_ = struct {
 	After: "after",
 }
 
-func ReadOneService(qb *orm.QB, model *Service) (*Service, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllService(qb *orm.QB) (ServiceList, error) {
-	var results ServiceList
-	err := qb.ReadAll(
-		func() model.Model { return &Service{} },
-		func(m model.Model) { results = append(results, m.(*Service)) },
-	)
-	return results, err
-}
-
 func (m *Service) SchemaExt() []model.FieldExt {
 	return []model.FieldExt{
 		{Field: ServiceModel.Fields[2], Ref: "specialty", RefColumn: "id", OnDelete: ""},
@@ -330,23 +295,6 @@ var ServiceAgreement_ = struct {
 	UpdatedAt: "updated_at",
 }
 
-func ReadOneServiceAgreement(qb *orm.QB, model *ServiceAgreement) (*ServiceAgreement, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllServiceAgreement(qb *orm.QB) (ServiceAgreementList, error) {
-	var results ServiceAgreementList
-	err := qb.ReadAll(
-		func() model.Model { return &ServiceAgreement{} },
-		func(m model.Model) { results = append(results, m.(*ServiceAgreement)) },
-	)
-	return results, err
-}
-
 func (m *ServiceAgreement) SchemaExt() []model.FieldExt {
 	return []model.FieldExt{
 		{Field: ServiceAgreementModel.Fields[2], Ref: "service", RefColumn: "id", OnDelete: ""},
@@ -418,23 +366,6 @@ var ServiceSupply_ = struct {
 	ItemId: "item_id",
 	Quantity: "quantity",
 	UpdatedAt: "updated_at",
-}
-
-func ReadOneServiceSupply(qb *orm.QB, model *ServiceSupply) (*ServiceSupply, error) {
-	err := qb.ReadOne()
-	if err != nil {
-		return nil, err
-	}
-	return model, nil
-}
-
-func ReadAllServiceSupply(qb *orm.QB) (ServiceSupplyList, error) {
-	var results ServiceSupplyList
-	err := qb.ReadAll(
-		func() model.Model { return &ServiceSupply{} },
-		func(m model.Model) { results = append(results, m.(*ServiceSupply)) },
-	)
-	return results, err
 }
 
 func (m *ServiceSupply) SchemaExt() []model.FieldExt {

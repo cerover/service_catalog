@@ -50,13 +50,13 @@ func TestServiceRecipe_Rules(t *testing.T) {
 
 	// same supply twice
 	c.Call(router.Operation{Module: servicecatalog.ModelName, Entity: "service_supply", Action: model.Create}, &crud.CreateArgs{Records: []model.Model{&servicecatalog.ServiceSupply{ServiceId: svc.Id, ItemId: "item-1", Quantity: 5}}}, &sup, func(e error){ err = e })
-	if err == nil || err.Error() != "loopback: 409 receta_duplicada" {
+	if err == nil || err.Error() != "loopback: 409 duplicate supply line" {
 		t.Errorf("same supply twice: got %v", err)
 	}
 
 	// negative quantity
 	c.Call(router.Operation{Module: servicecatalog.ModelName, Entity: "service_supply", Action: model.Create}, &crud.CreateArgs{Records: []model.Model{&servicecatalog.ServiceSupply{ServiceId: svc.Id, ItemId: "item-2", Quantity: -1}}}, &sup, func(e error){ err = e })
-	if err == nil || err.Error() != "loopback: 400 cantidad debe ser mayor a cero" {
+	if err == nil || err.Error() != "loopback: 400 quantity must be greater than zero" {
 		t.Errorf("negative quantity: got %v", err)
 	}
 }

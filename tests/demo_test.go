@@ -4,19 +4,12 @@ package tests
 
 import (
 	"testing"
+
 	"github.com/veltylabs/service_catalog/seed"
-	"webtyp.com/view"
+	"webtyp.com/layout/app/demotest"
 )
 
-func TestDemo_Valid(t *testing.T) {
-	d, err := seed.Demo()
-	if err != nil {
-		t.Fatalf("Demo: %v", err)
-	}
-	if err := d.Validate(); err != nil {
-		t.Fatalf("expected nil err, got %v", err)
-	}
-	if len(d.Screens(view.BrowserDeps{})) == 0 {
-		t.Errorf("expected screens, got 0")
-	}
+// Cada caso de la demo abre y muestra sus pantallas en el navegador.
+func TestDemo_EveryCaseOpens(t *testing.T) {
+	demotest.EveryCase(t, seed.Demo)
 }

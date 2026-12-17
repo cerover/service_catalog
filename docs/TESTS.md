@@ -8,7 +8,7 @@
 | [TestReadModel_Currencies](../tests/currency_test.go) | read currencies | TestReadModel_Currencies |
 | [TestMount_MatchesDefinition](../tests/conformance_test.go) | definition | TestMount_MatchesDefinition |
 | [TestCurrencyValidation](../tests/currency_test.go) | currency validation | TestCurrencyValidation |
-| [TestDemo_Valid](../tests/demo_test.go) | demo valid | TestDemo_Valid |
+| [TestDemo_EveryCaseOpens](../tests/demo_test.go) | Cada caso de la demo abre y muestra sus pantallas en el navegador |
 | [TestSentinelErrorKinds](../tests/error_test.go) | error kinds | TestSentinelErrorKinds |
 | [TestSentinelErrorTexts](../tests/error_test.go) | error texts | TestSentinelErrorTexts |
 | [TestItemsDeclaredOnFields](../tests/items_test.go) | field items | TestItemsDeclaredOnFields |

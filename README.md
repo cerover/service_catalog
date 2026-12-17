@@ -90,3 +90,5 @@ Las operaciones son las de [`crud`](https://github.com/webtyp/crud), pedidas con
 | 2 | [docs/TESTS.md](docs/TESTS.md) | ¿Qué comportamiento está probado? Léelo antes de cambiar una regla. |
 | 3 | [docs/diagrams/database.md](docs/diagrams/database.md) | ¿Cómo se relacionan las tablas? Léelo antes de cambiar el esquema. |
 | 4 | [docs/diagrams/service_card.md](docs/diagrams/service_card.md) | ¿Cómo se ve la ficha de un servicio? Léelo antes de cambiar la pantalla. |
+
+Sin conexión: `SyncRules`/`SyncTables` (D22).

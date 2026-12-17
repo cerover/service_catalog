@@ -12,7 +12,8 @@ func (m *Module) ListServiceSupplies(tenantId, serviceId string) ([]ServiceSuppl
 	if serviceId != "" {
 		qb = qb.Where(ServiceSupply_.ServiceId).Eq(serviceId)
 	}
-	list, err := ReadAllServiceSupply(qb)
+	var list ServiceSupplyList
+	err := qb.ReadList(&list)
 	if err != nil {
 		return nil, err
 	}

@@ -16,7 +16,7 @@ const (
 )
 
 // Label es el texto a mostrar en el ítem de navegación.
-const Label = "Catálogo"
+const Label = "Catalog"
 
 const (
 	IconCatalog     = svg.Icon("service_catalog")

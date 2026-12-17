@@ -25,7 +25,7 @@ func TestPricePending(t *testing.T) {
 	active := base
 	active.IsActive = true
 	c.Call(router.Operation{Module: servicecatalog.ModelName, Entity: "service", Action: model.Create}, &crud.CreateArgs{Records: []model.Model{&active}}, &active, func(e error){ err = e })
-	if err == nil || err.Error() != "loopback: 400 servicio activo necesita precio" {
+	if err == nil || err.Error() != "loopback: 400 active service needs a price" {
 		t.Fatalf("active with price 0: err = %v, want ErrActiveNeedsPrice", err)
 	}
 
@@ -37,7 +37,7 @@ func TestPricePending(t *testing.T) {
 
 	svc.IsActive = true
 	c.Call(router.Operation{Module: servicecatalog.ModelName, Entity: "service", Action: model.Update}, &crud.UpdateArgs{Record: &svc, Fields: []string{"is_active"}, IDs: []string{svc.Id}}, &svc, func(e error){ err = e })
-	if err == nil || err.Error() != "loopback: 400 servicio activo necesita precio" {
+	if err == nil || err.Error() != "loopback: 400 active service needs a price" {
 		t.Fatalf("activating without price: err = %v, want ErrActiveNeedsPrice", err)
 	}
 

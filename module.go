@@ -72,7 +72,7 @@ func (m *Module) GetSpecialty(tenantId, id string) (Specialty, error) {
 	if tenantId != "" {
 		qb = qb.Where(Specialty_.TenantId).Eq(tenantId)
 	}
-	_, err := ReadOneSpecialty(qb, &spec)
+	err := qb.ReadOne()
 	if err != nil {
 		if orm.IsNotFound(err) {
 			return Specialty{}, ErrSpecialtyNotFound
@@ -86,7 +86,7 @@ func (m *Module) GetSpecialty(tenantId, id string) (Specialty, error) {
 func (m *Module) GetSpecialtyByPrefix(tenantId, prefix string) (Specialty, error) {
 	var spec Specialty
 	qb := m.db.Query(&spec).Where(Specialty_.Prefix).Eq(prefix).Where(Specialty_.TenantId).Eq(tenantId)
-	_, err := ReadOneSpecialty(qb, &spec)
+	err := qb.ReadOne()
 	if err != nil {
 		if orm.IsNotFound(err) {
 			return Specialty{}, ErrSpecialtyNotFound
@@ -114,7 +114,8 @@ func (m *Module) listSpecialties(tenantId, search, after string, limit int64) ([
 	if limit > 0 {
 		qb = qb.Limit(int(limit))
 	}
-	results, err := ReadAllSpecialty(qb)
+	var results SpecialtyList
+	err := qb.ReadList(&results)
 	if err != nil {
 		return nil, err
 	}
@@ -134,7 +135,7 @@ func (m *Module) GetService(tenantId, id string) (Service, error) {
 	if tenantId != "" {
 		qb = qb.Where(Service_.TenantId).Eq(tenantId)
 	}
-	_, err := ReadOneService(qb, &item)
+	err := qb.ReadOne()
 	if err != nil {
 		if orm.IsNotFound(err) {
 			return Service{}, ErrNotFound
@@ -148,7 +149,7 @@ func (m *Module) GetService(tenantId, id string) (Service, error) {
 func (m *Module) FindBySKU(tenantId, sku string) (Service, error) {
 	var item Service
 	qb := m.db.Query(&item).Where(Service_.Sku).Eq(sku).Where(Service_.TenantId).Eq(tenantId)
-	_, err := ReadOneService(qb, &item)
+	err := qb.ReadOne()
 	if err != nil {
 		if orm.IsNotFound(err) {
 			return Service{}, ErrNotFound
@@ -183,7 +184,8 @@ func (m *Module) ListServices(tenantId string, filter *Service) ([]Service, erro
 	if filter.Offset > 0 {
 		qb = qb.Offset(int(filter.Offset))
 	}
-	results, err := ReadAllService(qb)
+	var results ServiceList
+	err := qb.ReadList(&results)
 	if err != nil {
 		return nil, err
 	}
@@ -229,7 +231,8 @@ func (m *Module) ListServiceAgreements(tenantId, serviceId string) ([]ServiceAgr
 	if serviceId != "" {
 		qb = qb.Where(ServiceAgreement_.ServiceId).Eq(serviceId)
 	}
-	results, err := ReadAllServiceAgreement(qb)
+	var results ServiceAgreementList
+	err := qb.ReadList(&results)
 	if err != nil {
 		return nil, err
 	}
@@ -244,7 +247,7 @@ func (m *Module) ListServiceAgreements(tenantId, serviceId string) ([]ServiceAgr
 func (m *Module) GetServiceAgreement(tenantId, id string) (ServiceAgreement, error) {
 	var a ServiceAgreement
 	qb := m.db.Query(&a).Where(ServiceAgreement_.Id).Eq(id).Where(ServiceAgreement_.TenantId).Eq(tenantId)
-	_, err := ReadOneServiceAgreement(qb, &a)
+	err := qb.ReadOne()
 	if err != nil {
 		if orm.IsNotFound(err) {
 			return ServiceAgreement{}, ErrNotFound

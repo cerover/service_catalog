@@ -5,20 +5,20 @@ import (
 )
 
 const (
-	ErrNotFound           model.NotFound = "servicio_no_encontrado"
-	ErrSpecialtyNotFound  model.NotFound = "especialidad_no_encontrada"
-	ErrSupplyLineNotFound model.NotFound = "receta_no_encontrada"
+	ErrNotFound           model.NotFound = "service not found"
+	ErrSpecialtyNotFound  model.NotFound = "specialty not found"
+	ErrSupplyLineNotFound model.NotFound = "supply line not found"
 
-	ErrAlreadyExists         model.Conflict = "servicio_duplicado"
-	ErrSpecialtyPrefixExists model.Conflict = "prefijo_duplicado"
-	ErrSupplyLineExists      model.Conflict = "receta_duplicada"
+	ErrAlreadyExists         model.Conflict = "duplicate service"
+	ErrSpecialtyPrefixExists model.Conflict = "duplicate prefix"
+	ErrSupplyLineExists      model.Conflict = "duplicate supply line"
 
-	ErrSpecialtyInUse      model.Invalid = "especialidad en uso"
-	ErrQuantity            model.Invalid = "cantidad debe ser mayor a cero"
-	ErrUnsupportedCurrency model.Invalid = "moneda no soportada"
+	ErrSpecialtyInUse      model.Invalid = "specialty in use"
+	ErrQuantity            model.Invalid = "quantity must be greater than zero"
+	ErrUnsupportedCurrency model.Invalid = "unsupported currency"
 	// ErrActiveNeedsPrice: un servicio activo se puede reservar y cobrar, así que necesita precio. Uno sin precio
 	// todavía (por ejemplo, recién importado) se guarda inactivo hasta que alguien le ponga el precio.
-	ErrActiveNeedsPrice model.Invalid = "servicio activo necesita precio"
+	ErrActiveNeedsPrice model.Invalid = "active service needs a price"
 
 	ErrCannotRead model.Invalid = "service_catalog: cannot read the request"
 )
