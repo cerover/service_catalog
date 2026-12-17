@@ -12,7 +12,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.18
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.176
+	webtyp.com/layout v0.3.185
 	webtyp.com/model v0.2.35
 	webtyp.com/orm v0.12.73
 	webtyp.com/palette v0.0.46
@@ -68,8 +68,6 @@ require (
 )
 
 replace webtyp.com/dom => ../../../webtyp/dom
-
-replace webtyp.com/layout => ../../../webtyp/layout
 
 replace webtyp.com/components => ../../../webtyp/components
 

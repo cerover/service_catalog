@@ -82,5 +82,3 @@ require (
 	webtyp.com/view v0.6.128 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
-
-replace webtyp.com/layout => ../../../../webtyp/layout
