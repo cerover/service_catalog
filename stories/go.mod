@@ -33,7 +33,7 @@ require (
 	webtyp.com/crud v0.0.55 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.44 // indirect
-	webtyp.com/dbsync v0.3.125 // indirect
+	webtyp.com/dbsync v0.3.126 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/ddl v0.0.68 // indirect
 	webtyp.com/definitioncheck v0.0.18 // indirect
@@ -41,7 +41,7 @@ require (
 	webtyp.com/devbrowser v0.6.47 // indirect
 	webtyp.com/device v0.1.3 // indirect
 	webtyp.com/document v0.0.7 // indirect
-	webtyp.com/dom v0.13.46 // indirect
+	webtyp.com/dom v0.13.47 // indirect
 	webtyp.com/env v0.1.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
@@ -66,7 +66,7 @@ require (
 	webtyp.com/msgtype v0.1.2 // indirect
 	webtyp.com/orm v0.12.78 // indirect
 	webtyp.com/outbox v0.1.80 // indirect
-	webtyp.com/palette v0.0.46 // indirect
+	webtyp.com/palette v0.0.51 // indirect
 	webtyp.com/postgres v0.4.56 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
 	webtyp.com/router v0.5.28 // indirect
@@ -79,6 +79,6 @@ require (
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
-	webtyp.com/view v0.6.135 // indirect
+	webtyp.com/view v0.6.136 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
