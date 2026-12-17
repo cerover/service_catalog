@@ -12,7 +12,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.20
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.196
+	webtyp.com/layout v0.3.197
 	webtyp.com/model v0.2.37
 	webtyp.com/orm v0.12.78
 	webtyp.com/palette v0.0.51
@@ -32,7 +32,7 @@ require (
 	webtyp.com/calendar v0.1.1 // indirect
 	webtyp.com/changelog v0.2.76 // indirect
 	webtyp.com/color v0.1.20 // indirect
-	webtyp.com/components v0.8.102 // indirect
+	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.6 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
