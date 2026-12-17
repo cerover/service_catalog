@@ -18,7 +18,7 @@ const crudToggle = "cv-crudtoggle"
 type Given struct {
 	SetUpAdmin         func(ses *apptest.Session)
 	AddProfessional    func(admin *apptest.Session, rut, name, specialty string)
-	EnableForStaff     func(admin *apptest.Session, durationMin string)
+	EnableForStaff     func(admin *apptest.Session, service, durationMin string)
 	OpenBooking        func(admin *apptest.Session)
 	PickSpecialtyChip func(admin *apptest.Session, specialty string)
 	// ExpectServiceOffered elige el servicio name en la reserva y comprueba que muestra esos textos.
