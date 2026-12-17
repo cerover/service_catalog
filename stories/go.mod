@@ -26,14 +26,14 @@ require (
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.0 // indirect
-	webtyp.com/changelog v0.2.70 // indirect
+	webtyp.com/changelog v0.2.71 // indirect
 	webtyp.com/color v0.1.18 // indirect
 	webtyp.com/context v0.0.23 // indirect
 	webtyp.com/country v0.0.2 // indirect
-	webtyp.com/crud v0.0.50 // indirect
+	webtyp.com/crud v0.0.51 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/css v0.4.42 // indirect
-	webtyp.com/dbsync v0.3.118 // indirect
+	webtyp.com/dbsync v0.3.119 // indirect
 	webtyp.com/dbus v0.1.1 // indirect
 	webtyp.com/ddl v0.0.66 // indirect
 	webtyp.com/definitioncheck v0.0.17 // indirect
@@ -64,12 +64,12 @@ require (
 	webtyp.com/minify/v2 v2.25.1 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/orm v0.12.73 // indirect
-	webtyp.com/outbox v0.1.74 // indirect
+	webtyp.com/orm v0.12.74 // indirect
+	webtyp.com/outbox v0.1.75 // indirect
 	webtyp.com/palette v0.0.46 // indirect
 	webtyp.com/postgres v0.4.56 // indirect
 	webtyp.com/pwa v0.2.24 // indirect
-	webtyp.com/router v0.5.25 // indirect
+	webtyp.com/router v0.5.26 // indirect
 	webtyp.com/rpc v0.2.60 // indirect
 	webtyp.com/screenshot v0.0.2 // indirect
 	webtyp.com/securityevent v0.0.10 // indirect
@@ -79,6 +79,6 @@ require (
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.6 // indirect
-	webtyp.com/view v0.6.128 // indirect
+	webtyp.com/view v0.6.129 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
