@@ -7,7 +7,7 @@ replace github.com/veltylabs/service_catalog => ../
 require (
 	github.com/veltylabs/service_catalog v0.6.84
 	webtyp.com/apptest v0.0.13
-	webtyp.com/model v0.2.36
+	webtyp.com/model v0.2.37
 	webtyp.com/widget v0.6.61
 )
 
@@ -40,8 +40,8 @@ require (
 	webtyp.com/deploy v0.2.120 // indirect
 	webtyp.com/devbrowser v0.6.47 // indirect
 	webtyp.com/device v0.1.3 // indirect
-	webtyp.com/document v0.0.6 // indirect
-	webtyp.com/dom v0.13.42 // indirect
+	webtyp.com/document v0.0.7 // indirect
+	webtyp.com/dom v0.13.45 // indirect
 	webtyp.com/env v0.1.5 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/events v0.1.23 // indirect
@@ -79,6 +79,6 @@ require (
 	webtyp.com/time v0.6.8 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
-	webtyp.com/view v0.6.132 // indirect
+	webtyp.com/view v0.6.133 // indirect
 	webtyp.com/webauthn v0.1.16 // indirect
 )
