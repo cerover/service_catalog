@@ -12,7 +12,7 @@ require (
 	webtyp.com/fmt v1.0.5
 	webtyp.com/input v0.2.20
 	webtyp.com/lang v0.1.25
-	webtyp.com/layout v0.3.198
+	webtyp.com/layout v0.3.199
 	webtyp.com/model v0.2.37
 	webtyp.com/orm v0.12.78
 	webtyp.com/palette v0.0.52
@@ -48,7 +48,7 @@ require (
 	webtyp.com/font v0.0.8 // indirect
 	webtyp.com/form v0.4.98 // indirect
 	webtyp.com/gamepad v0.0.4 // indirect
-	webtyp.com/html v0.0.36 // indirect
+	webtyp.com/html v0.0.42 // indirect
 	webtyp.com/icons v0.0.62 // indirect
 	webtyp.com/idempotency v0.1.41 // indirect
 	webtyp.com/image v0.1.30 // indirect
