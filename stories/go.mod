@@ -56,7 +56,7 @@ require (
 	webtyp.com/idempotency v0.1.41 // indirect
 	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/input v0.2.20 // indirect
-	webtyp.com/js v0.1.12 // indirect
+	webtyp.com/js v0.1.14 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/keyring v0.2.10 // indirect
 	webtyp.com/lang v0.1.25 // indirect
@@ -76,7 +76,7 @@ require (
 	webtyp.com/sitec v0.2.135 // indirect
 	webtyp.com/storage v0.2.16 // indirect
 	webtyp.com/svg v0.3.56 // indirect
-	webtyp.com/time v0.6.8 // indirect
+	webtyp.com/time v0.6.9 // indirect
 	webtyp.com/tinygo v1.0.2 // indirect
 	webtyp.com/unixid v0.3.7 // indirect
 	webtyp.com/view v0.6.136 // indirect
