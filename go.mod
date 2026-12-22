@@ -38,7 +38,7 @@ require (
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.47 // indirect
-	webtyp.com/erd v0.0.88 // indirect
+	webtyp.com/erd v0.0.89 // indirect
 	webtyp.com/escape v0.1.0 // indirect
 	webtyp.com/fetch v0.1.34 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
