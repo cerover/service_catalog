@@ -5,7 +5,7 @@ go 1.27.4
 require (
 	webtyp.com/agenttools v0.0.41
 	webtyp.com/crud v0.0.55
-	webtyp.com/dbsync v0.3.126
+	webtyp.com/dbsync v0.3.127
 	webtyp.com/ddl v0.0.68
 	webtyp.com/definitioncheck v0.0.18
 	webtyp.com/events v0.1.23
@@ -25,6 +25,7 @@ require (
 )
 
 require (
+	github.com/veltylabs/service_catalog/stories v0.6.84 // indirect
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/backoff v0.2.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
