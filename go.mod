@@ -25,7 +25,6 @@ require (
 )
 
 require (
-	github.com/veltylabs/service_catalog/stories v0.6.84 // indirect
 	webtyp.com/await v0.1.2 // indirect
 	webtyp.com/backoff v0.2.5 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
@@ -48,7 +47,7 @@ require (
 	webtyp.com/form v0.4.99 // indirect
 	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.42 // indirect
-	webtyp.com/icons v0.0.62 // indirect
+	webtyp.com/icons v0.0.66 // indirect
 	webtyp.com/idempotency v0.1.41 // indirect
 	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/js v0.1.14 // indirect
