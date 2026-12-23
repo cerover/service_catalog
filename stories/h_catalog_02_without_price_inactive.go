@@ -3,6 +3,7 @@ package stories
 import (
 	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/apptest"
+	"webtyp.com/lang"
 )
 
 // ServiceWithoutPriceCannotBeActive: un servicio con precio 0 nace inactivo y no se puede activar, porque un
@@ -17,6 +18,6 @@ var ServiceWithoutPriceCannotBeActive = apptest.Story[Given]{
 		AddSpecialty(admin, "md", "Medicina general")
 		AddInactiveService(admin, "MD002", "Evaluación sin costo", "0")
 		admin.Check(servicecatalog.Service_.IsActive)
-		admin.ExpectPageText(string(servicecatalog.ErrActiveNeedsPrice))
+		admin.ExpectPageText(lang.Translate(string(servicecatalog.ErrActiveNeedsPrice)).String())
 	},
 }

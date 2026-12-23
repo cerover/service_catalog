@@ -5,8 +5,9 @@ go 1.27.4
 replace github.com/cerover/service_catalog => ../
 
 require (
-	github.com/cerover/service_catalog v0.6.85
+	github.com/cerover/service_catalog v0.6.86
 	webtyp.com/apptest v0.0.13
+	webtyp.com/lang v0.1.25
 	webtyp.com/model v0.2.38
 	webtyp.com/widget v0.6.61
 )
@@ -59,7 +60,6 @@ require (
 	webtyp.com/js v0.1.14 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/keyring v0.2.10 // indirect
-	webtyp.com/lang v0.1.25 // indirect
 	webtyp.com/mcp v0.3.45 // indirect
 	webtyp.com/minify/v2 v2.25.1 // indirect
 	webtyp.com/modfind v0.0.11 // indirect
