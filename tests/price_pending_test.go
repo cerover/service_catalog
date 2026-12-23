@@ -5,7 +5,7 @@ import (
 	"webtyp.com/crud"
 	"webtyp.com/model"
 	"webtyp.com/router"
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 )
 
 // Un servicio sin precio todavía (0) se puede guardar inactivo; activo necesita precio.

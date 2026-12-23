@@ -4,7 +4,7 @@ import (
 	"webtyp.com/crud"
 	"webtyp.com/model"
 	"webtyp.com/router"
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 )
 
 func TestReadModel_Currencies(t *testing.T) {

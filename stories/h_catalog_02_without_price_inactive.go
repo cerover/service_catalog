@@ -1,7 +1,7 @@
 package stories
 
 import (
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/apptest"
 )
 

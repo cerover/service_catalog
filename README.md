@@ -27,7 +27,7 @@ módulo, como `appointment_booking`, necesita saber qué servicios se ofrecen, a
 package main
 
 import (
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/fmt"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"

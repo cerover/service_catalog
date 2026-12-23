@@ -37,9 +37,9 @@ Así, la Dra. A y el Dr. B ofrecen **el mismo** servicio `mdcong` (Consulta gene
 
 ## Cómo se pasó de Pa100T al catálogo
 
-1. Se agruparon las 131 filas por lo que realmente eran ([CATALOGO_SERVICIOS.md](https://github.com/veltylabs/mjosefa-cms/blob/main/docs/service_catalog/CATALOGO_SERVICIOS.md) (en `mjosefa-cms`, primer cliente), columna
+1. Se agruparon las 131 filas por lo que realmente eran ([CATALOGO_SERVICIOS.md](https://github.com/cerover/mjosefa-cms/blob/main/docs/service_catalog/CATALOGO_SERVICIOS.md) (en `mjosefa-cms`, primer cliente), columna
    «código(s) origen»). Los casos dudosos quedaron marcados ⚠️ y los que nadie supo explicar, 🟡.
-2. El resultado es [migrate/pastdb/catalog.csv](https://github.com/veltylabs/mjosefa-cms/blob/main/migrate/pastdb/catalog.csv): 100 servicios.
+2. El resultado es [migrate/pastdb/catalog.csv](https://github.com/cerover/mjosefa-cms/blob/main/migrate/pastdb/catalog.csv): 100 servicios.
 3. Cada fila antigua apunta a su servicio en `migrate/pastdb/service_map.csv` (`código,nombre → sku`), que se revisa a
    mano antes de importar: una fila sin equivalencia detiene la importación.
 

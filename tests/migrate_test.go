@@ -6,8 +6,8 @@ import (
 	"webtyp.com/ddl"
 	"webtyp.com/model"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
-	"github.com/veltylabs/service_catalog/migrate"
+	servicecatalog "github.com/cerover/service_catalog"
+	"github.com/cerover/service_catalog/migrate"
 )
 
 // migrationModels son las tablas de este repo en orden de clave foránea: el orden en que Migrate las crea.

@@ -1,11 +1,11 @@
-module github.com/veltylabs/service_catalog/stories
+module github.com/cerover/service_catalog/stories
 
 go 1.27.4
 
-replace github.com/veltylabs/service_catalog => ../
+replace github.com/cerover/service_catalog => ../
 
 require (
-	github.com/veltylabs/service_catalog v0.6.84
+	github.com/cerover/service_catalog v0.6.85
 	webtyp.com/apptest v0.0.13
 	webtyp.com/model v0.2.38
 	webtyp.com/widget v0.6.61

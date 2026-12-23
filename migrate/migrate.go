@@ -3,7 +3,7 @@ package migrate
 import (
 	"webtyp.com/ddl"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 )
 
 // Migrate reconcilia el esquema de base de datos que pertenece a service_catalog: Specialty,
@@ -13,7 +13,7 @@ import (
 // Deliberadamente NO es llamado por New, y vive deliberadamente en su propio paquete
 // en lugar de un archivo en el paquete raíz: nada en la ruta de compilación WASM de
 // una aplicación consumidora (su view.go, que importa el paquete raíz servicecatalog para
-// servicecatalog.NewView) importa jamás "github.com/veltylabs/service_catalog/migrate" — así
+// servicecatalog.NewView) importa jamás "github.com/cerover/service_catalog/migrate" — así
 // webtyp.com/ddl nunca entra en ese grafo de compilación, independientemente de las etiquetas
 // de compilación en el lado del consumidor.
 //

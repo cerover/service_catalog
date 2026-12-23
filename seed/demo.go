@@ -1,8 +1,8 @@
 package seed
 
 import (
-	servicecatalog "github.com/veltylabs/service_catalog"
-	"github.com/veltylabs/service_catalog/ui"
+	servicecatalog "github.com/cerover/service_catalog"
+	"github.com/cerover/service_catalog/ui"
 	"webtyp.com/crud"
 	"webtyp.com/palette"
 	paletteseed "webtyp.com/palette/seed"

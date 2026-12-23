@@ -1,7 +1,7 @@
 package ui
 
 import (
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/lang"
 	"webtyp.com/model"
 	"webtyp.com/view"

@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 )
 
 func TestItemsDeclaredOnFields(t *testing.T) {

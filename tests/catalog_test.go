@@ -5,7 +5,7 @@ import (
 	"webtyp.com/crud"
 	"webtyp.com/model"
 	"webtyp.com/router"
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"
 	"webtyp.com/events/inprocess"

@@ -1,7 +1,7 @@
 package buildassets
 
 import (
-	"github.com/veltylabs/service_catalog/ui"
+	"github.com/cerover/service_catalog/ui"
 	"webtyp.com/svg/sprite"
 )
 

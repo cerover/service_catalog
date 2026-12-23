@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 )
 
 // Lo que guardan los métodos Go del módulo (los que usan una importación, el seed y la migración) se lee después: un

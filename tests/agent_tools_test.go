@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
+	servicecatalog "github.com/cerover/service_catalog"
 	"webtyp.com/agenttools"
 	"webtyp.com/definitioncheck"
 	"webtyp.com/model"

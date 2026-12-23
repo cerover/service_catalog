@@ -3,8 +3,8 @@ package tests
 import (
 	"testing"
 
-	servicecatalog "github.com/veltylabs/service_catalog"
-	"github.com/veltylabs/service_catalog/seed"
+	servicecatalog "github.com/cerover/service_catalog"
+	"github.com/cerover/service_catalog/seed"
 	"webtyp.com/events/inprocess"
 	"webtyp.com/orm"
 	"webtyp.com/storage/mem"

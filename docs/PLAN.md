@@ -8,7 +8,7 @@ REVIEWER: none
 > **Finish by yourself:** when the delivery check passes, commit, push and open the pull request. Never ask whether to
 > proceed or finalize — nobody answers, and a session that waits ends without your work.
 
-# Plan — `github.com/veltylabs/service_catalog`: bring the module to the current `crud`
+# Plan — `github.com/cerover/service_catalog`: bring the module to the current `crud`
 
 Orchestrated from the owner's `EXECUTION_ORDER_MASTER_PLAN` (block E). **Do not start before the versions table below has no `{{` left** (it is filled when the framework release of «RECORD_SEARCH phase 2» is published).
 
@@ -136,8 +136,8 @@ Apply this diff to `tests/migrate_test.go` (verified: with it `gotest` is green)
  	"webtyp.com/storage"
 +	"webtyp.com/storage/mem"
  
- 	servicecatalog "github.com/veltylabs/service_catalog"
- 	"github.com/veltylabs/service_catalog/migrate"
+ 	servicecatalog "github.com/cerover/service_catalog"
+ 	"github.com/cerover/service_catalog/migrate"
 @@ -15,6 +16,7 @@
  // migrateConn es la base de datos que ve la migración: Exec no hace nada, y
  // TableColumns responde qué columnas tiene ya cada tabla.

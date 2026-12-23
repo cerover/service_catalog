@@ -1,4 +1,4 @@
-module github.com/veltylabs/service_catalog
+module github.com/cerover/service_catalog
 
 go 1.27.4
 
