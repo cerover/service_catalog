@@ -3,44 +3,44 @@ module github.com/cerover/service_catalog
 go 1.27.4
 
 require (
-	webtyp.com/agenttools v0.0.45
-	webtyp.com/crud v0.0.59
-	webtyp.com/dbsync v0.3.130
+	webtyp.com/agenttools v0.0.49
+	webtyp.com/crud v0.0.63
+	webtyp.com/dbsync v0.3.134
 	webtyp.com/ddl v0.0.69
 	webtyp.com/definitioncheck v0.0.20
 	webtyp.com/events v0.1.24
 	webtyp.com/fmt v1.0.6
-	webtyp.com/input v0.2.22
-	webtyp.com/lang v0.1.25
+	webtyp.com/input v0.2.23
+	webtyp.com/lang v0.1.29
 	webtyp.com/layout v0.3.200
 	webtyp.com/model v0.2.38
-	webtyp.com/orm v0.12.82
-	webtyp.com/palette v0.0.56
-	webtyp.com/router v0.5.30
+	webtyp.com/orm v0.12.86
+	webtyp.com/palette v0.0.60
+	webtyp.com/router v0.5.31
 	webtyp.com/storage v0.2.17
 	webtyp.com/svg v0.3.56
-	webtyp.com/time v0.6.9
-	webtyp.com/unixid v0.3.8
-	webtyp.com/view v0.6.138
+	webtyp.com/time v0.6.10
+	webtyp.com/unixid v0.3.9
+	webtyp.com/view v0.6.143
 )
 
 require (
 	webtyp.com/await v0.1.2 // indirect
-	webtyp.com/backoff v0.2.6 // indirect
+	webtyp.com/backoff v0.2.7 // indirect
 	webtyp.com/base64 v0.0.6 // indirect
 	webtyp.com/buildassets v0.0.1 // indirect
 	webtyp.com/calendar v0.1.1 // indirect
-	webtyp.com/changelog v0.2.80 // indirect
-	webtyp.com/color v0.1.21 // indirect
+	webtyp.com/changelog v0.2.84 // indirect
+	webtyp.com/color v0.1.25 // indirect
 	webtyp.com/components v0.8.103 // indirect
 	webtyp.com/context v0.0.23 // indirect
-	webtyp.com/country v0.0.6 // indirect
+	webtyp.com/country v0.0.9 // indirect
 	webtyp.com/crypto v0.0.34 // indirect
 	webtyp.com/document v0.0.7 // indirect
 	webtyp.com/dom v0.13.47 // indirect
-	webtyp.com/erd v0.0.92 // indirect
+	webtyp.com/erd v0.0.96 // indirect
 	webtyp.com/escape v0.1.0 // indirect
-	webtyp.com/fetch v0.1.34 // indirect
+	webtyp.com/fetch v0.1.36 // indirect
 	webtyp.com/filepath v0.1.3 // indirect
 	webtyp.com/files v0.0.4 // indirect
 	webtyp.com/filetype v0.1.5 // indirect
@@ -48,7 +48,7 @@ require (
 	webtyp.com/gamepad v0.0.4 // indirect
 	webtyp.com/html v0.0.42 // indirect
 	webtyp.com/icons v0.0.66 // indirect
-	webtyp.com/idempotency v0.1.45 // indirect
+	webtyp.com/idempotency v0.1.48 // indirect
 	webtyp.com/image v0.1.30 // indirect
 	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
@@ -56,10 +56,10 @@ require (
 	webtyp.com/llm v0.2.7 // indirect
 	webtyp.com/media v0.0.54 // indirect
 	webtyp.com/msgtype v0.1.2 // indirect
-	webtyp.com/outbox v0.1.84 // indirect
-	webtyp.com/preferences v0.0.39 // indirect
+	webtyp.com/outbox v0.1.87 // indirect
+	webtyp.com/preferences v0.0.43 // indirect
 	webtyp.com/print v0.0.7 // indirect
-	webtyp.com/rpc v0.2.68 // indirect
-	webtyp.com/securityevent v0.0.14 // indirect
+	webtyp.com/rpc v0.2.72 // indirect
+	webtyp.com/securityevent v0.0.15 // indirect
 	webtyp.com/widget v0.6.61 // indirect
 )
