@@ -9,8 +9,8 @@ require (
 	webtyp.com/ddl v0.0.69
 	webtyp.com/definitioncheck v0.0.20
 	webtyp.com/events v0.1.24
-	webtyp.com/fmt v1.0.5
-	webtyp.com/input v0.2.20
+	webtyp.com/fmt v1.0.6
+	webtyp.com/input v0.2.22
 	webtyp.com/lang v0.1.25
 	webtyp.com/layout v0.3.200
 	webtyp.com/model v0.2.38
@@ -50,7 +50,7 @@ require (
 	webtyp.com/icons v0.0.66 // indirect
 	webtyp.com/idempotency v0.1.45 // indirect
 	webtyp.com/image v0.1.30 // indirect
-	webtyp.com/js v0.1.14 // indirect
+	webtyp.com/js v0.1.15 // indirect
 	webtyp.com/json v0.5.40 // indirect
 	webtyp.com/jsvalue v0.1.6 // indirect
 	webtyp.com/llm v0.2.7 // indirect

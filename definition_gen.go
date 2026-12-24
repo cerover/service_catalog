@@ -16,6 +16,7 @@ type Specialty struct {
 	Name string
 	Tone string
 	Description string
+	Icon string
 	Position int64
 	IsPublished bool
 	UpdatedAt time.Nano
@@ -25,7 +26,7 @@ func (m *Specialty) ModelName() string { return "specialty" }
 
 func (m *Specialty) Schema() []model.Field { return SpecialtyModel.Fields }
 
-func (m *Specialty) Pointers() []any { return []any{&m.Id, &m.TenantId, &m.Prefix, &m.Name, &m.Tone, &m.Description, &m.Position, &m.IsPublished, (*int64)(&m.UpdatedAt)} }
+func (m *Specialty) Pointers() []any { return []any{&m.Id, &m.TenantId, &m.Prefix, &m.Name, &m.Tone, &m.Description, &m.Icon, &m.Position, &m.IsPublished, (*int64)(&m.UpdatedAt)} }
 
 func (m *Specialty) IsNil() bool { return m == nil }
 
@@ -36,6 +37,7 @@ func (m *Specialty) EncodeFields(w model.FieldWriter) {
 	w.String("name", m.Name)
 	if m.Tone != "" { w.String("tone", m.Tone) }
 	if m.Description != "" { w.String("description", m.Description) }
+	if m.Icon != "" { w.String("icon", m.Icon) }
 	if m.Position != 0 { w.Int("position", m.Position) }
 	w.Bool("is_published", m.IsPublished)
 	if m.UpdatedAt != 0 { w.Int("updated_at", int64(m.UpdatedAt)) }
@@ -48,6 +50,7 @@ func (m *Specialty) DecodeFields(r model.FieldReader) {
 	if v, ok := r.String("name"); ok { m.Name = v }
 	if v, ok := r.String("tone"); ok { m.Tone = v }
 	if v, ok := r.String("description"); ok { m.Description = v }
+	if v, ok := r.String("icon"); ok { m.Icon = v }
 	if v, ok := r.Int("position"); ok { m.Position = v }
 	if v, ok := r.Bool("is_published"); ok { m.IsPublished = v }
 	if v, ok := r.Int("updated_at"); ok { m.UpdatedAt = time.Nano(v) }
@@ -76,6 +79,7 @@ var Specialty_ = struct {
 	Name string
 	Tone string
 	Description string
+	Icon string
 	Position string
 	IsPublished string
 	UpdatedAt string
@@ -86,6 +90,7 @@ var Specialty_ = struct {
 	Name: "name",
 	Tone: "tone",
 	Description: "description",
+	Icon: "icon",
 	Position: "position",
 	IsPublished: "is_published",
 	UpdatedAt: "updated_at",

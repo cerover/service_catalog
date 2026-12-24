@@ -24,7 +24,7 @@ const (
 )
 
 var SpecialtyModel = model.Definition{
-	Name: "specialty",
+	Name:  "specialty",
 	Allow: model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.AddMyBusinessRule, Read: model.HaveNoBusinessRule},
 	// Un agente de IA puede buscar, agregar, cambiar y borrar especialidades si la app las abre (appkit.App.OpenToAgents);
@@ -46,6 +46,10 @@ var SpecialtyModel = model.Definition{
 			Permitted: model.Permitted{Letters: true, Tilde: true, Spaces: true, Extra: []rune{'+', '(', ')'}, Minimum: 1, Maximum: 100}},
 		{Name: "tone", Type: input.Select(), Label: "Color", Help: "Color from the clinic palette.", OmitEmpty: true, Options: &palette.PaletteColorModel},
 		{Name: "description", Type: input.Textarea(), Label: "Description", OmitEmpty: true},
+		// icon: el dibujo SVG de la especialidad en el sitio público, editable sin recompilar. input.SVG admite el
+		// marcado y corta lo que sólo sirve para atacar; el sitio además lo limpia (webtyp.com/svg/sanitize) y lo
+		// muestra como <img>, donde un SVG nunca ejecuta nada.
+		{Name: "icon", Type: input.SVG(), Label: "Icon (SVG)", Help: "SVG drawing shown with this specialty on the public website. Draw it with currentColor so it takes the brand color.", OmitEmpty: true},
 		{Name: "position", Type: model.Int(), OmitEmpty: true},
 		// NotNull deliberadamente ausente: para un bool, NotNull rechaza el
 		// zero value (ValidateFields: field.NotNull && IsZeroPtr, y
@@ -59,7 +63,7 @@ var SpecialtyModel = model.Definition{
 }
 
 var ServiceModel = model.Definition{
-	Name: "service",
+	Name:  "service",
 	Allow: model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.AddMyBusinessRule, Read: model.AddMyBusinessRule},
 	Fields: model.Fields{
@@ -88,7 +92,7 @@ var ServiceModel = model.Definition{
 }
 
 var ServiceAgreementModel = model.Definition{
-	Name: "service_agreement",
+	Name:  "service_agreement",
 	Allow: model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.HaveNoBusinessRule, Read: model.HaveNoBusinessRule},
 	Fields: model.Fields{
@@ -106,7 +110,7 @@ var ServiceAgreementModel = model.Definition{
 // ServiceSupplyModel es una línea de la receta de insumos de un servicio: lo que usa una atención. item_id es una
 // referencia suave a un ítem de supply_manager (este módulo nunca lo importa); quantity está en la unidad del ítem.
 var ServiceSupplyModel = model.Definition{
-	Name: "service_supply",
+	Name:  "service_supply",
 	Allow: model.Create | model.Read | model.Update | model.Delete,
 	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.HaveNoBusinessRule, Read: model.HaveNoBusinessRule},
 	Fields: model.Fields{
@@ -120,7 +124,7 @@ var ServiceSupplyModel = model.Definition{
 }
 
 var CurrencyOptionModel = model.Definition{
-	Name: "currency_option",
+	Name:  "currency_option",
 	Allow: model.Read,
 	Rules: model.Rules{Read: model.AddMyBusinessRule},
 	Fields: model.Fields{
@@ -128,8 +132,7 @@ var CurrencyOptionModel = model.Definition{
 	},
 }
 
-
 var Definition = model.ModuleDefinition{
-	Name: "service_catalog",
+	Name:     "service_catalog",
 	Entities: []model.Definition{SpecialtyModel, ServiceModel, ServiceAgreementModel, ServiceSupplyModel, CurrencyOptionModel},
 }
