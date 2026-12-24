@@ -24,9 +24,12 @@ const (
 )
 
 var SpecialtyModel = model.Definition{
-	Name:  "specialty",
-	Allow: model.Create | model.Read | model.Update | model.Delete,
-	Rules: model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.AddMyBusinessRule, Read: model.HaveNoBusinessRule},
+	Name: "specialty",
+	// En el sitio público salen el nombre, la descripción y el ícono de las especialidades publicadas; un cambio
+	// aquí lo vuelve a publicar.
+	PublicKind: model.PublicService,
+	Allow:      model.Create | model.Read | model.Update | model.Delete,
+	Rules:      model.Rules{Create: model.AddMyBusinessRule, Update: model.AddMyBusinessRule, Delete: model.AddMyBusinessRule, Read: model.HaveNoBusinessRule},
 	// Un agente de IA puede buscar, agregar, cambiar y borrar especialidades si la app las abre (appkit.App.OpenToAgents);
 	// borrar lo confirma la persona antes.
 	OfferedToAgents: model.Create | model.Read | model.Update | model.Delete,
@@ -43,13 +46,13 @@ var SpecialtyModel = model.Definition{
 		// el floor de Text, no lo suma). Tilde cubre las vocales acentuadas
 		// sin listarlas una a una.
 		{Name: "name", Type: input.Text(), Label: "Name", NotNull: true,
-			Permitted: model.Permitted{Letters: true, Tilde: true, Spaces: true, Extra: []rune{'+', '(', ')'}, Minimum: 1, Maximum: 100}},
+			Permitted: model.Permitted{Letters: true, Tilde: true, Spaces: true, Extra: []rune{'+', '(', ')'}, Minimum: 1, Maximum: 100}, PublicRole: model.PublicTitle},
 		{Name: "tone", Type: input.Select(), Label: "Color", Help: "Color from the clinic palette.", OmitEmpty: true, Options: &palette.PaletteColorModel},
-		{Name: "description", Type: input.Textarea(), Label: "Description", OmitEmpty: true},
+		{Name: "description", Type: input.Textarea(), Label: "Description", OmitEmpty: true, PublicRole: model.PublicSummary},
 		// icon: el dibujo SVG de la especialidad en el sitio público, editable sin recompilar. input.SVG admite el
 		// marcado y corta lo que sólo sirve para atacar; el sitio además lo limpia (webtyp.com/svg/sanitize) y lo
 		// muestra como <img>, donde un SVG nunca ejecuta nada.
-		{Name: "icon", Type: input.SVG(), Label: "Icon (SVG)", Help: "SVG drawing shown with this specialty on the public website. Draw it with currentColor so it takes the brand color.", OmitEmpty: true},
+		{Name: "icon", Type: input.SVG(), Label: "Icon (SVG)", Help: "SVG drawing shown with this specialty on the public website. Draw it with currentColor so it takes the brand color.", OmitEmpty: true, PublicRole: model.PublicImage},
 		{Name: "position", Type: model.Int(), OmitEmpty: true},
 		// NotNull deliberadamente ausente: para un bool, NotNull rechaza el
 		// zero value (ValidateFields: field.NotNull && IsZeroPtr, y
