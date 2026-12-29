@@ -60,7 +60,7 @@ var SpecialtyModel = model.Definition{
 		// imposible crear una especialidad SIN publicar, justo lo opuesto
 		// de "cerrado por defecto". El false-por-defecto ya lo garantiza
 		// el zero value de Go, no una restricción de esquema.
-		{Name: "is_published", Type: input.Checkbox(), Label: "Published"},
+		{Name: "is_published", Type: input.Checkbox(), Label: "Published", PublicRole: model.PublicShownWhenTrue},
 		{Name: "updated_at", Type: model.NanoTime(), OmitEmpty: true, ServerOnly: true},
 	},
 }
