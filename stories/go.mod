@@ -2,8 +2,6 @@ module github.com/cerover/service_catalog/stories
 
 go 1.27.4
 
-replace github.com/cerover/service_catalog => ../
-
 require (
 	github.com/cerover/service_catalog v0.6.90
 	webtyp.com/apptest v0.0.46
